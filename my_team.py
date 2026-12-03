@@ -25,6 +25,7 @@ import heapq
 import random
 import time
 import traceback
+import os
 
 from contest.capture_agents import CaptureAgent
 from contest.game import Directions
@@ -81,7 +82,7 @@ RAID_ENABLED = True         # defender's occasional raid after a quiet period
 
 # Information shared by the two agents of a team, keyed by "is red".
 TEAM_INFO = {}
-import os
+
 DEBUG = os.environ.get('PACDEBUG') == '1'
 
 
